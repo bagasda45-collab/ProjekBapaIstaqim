@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bagas | Backend Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">Bagas<span>.dev</span></div>
+      <div class="nav-overlay"></div>
+      <ul class="nav-links">
+        <li class="close-menu"><i class="fas fa-times"></i></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="btn-primary">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="greeting">Halo, saya</span>
+          <h1 class="name">Bagas</h1>
+          <h2 class="title">Backend Developer</h2>
+          <p class="description">
+            Membangun sistem yang skalabel dan efisien di balik layar.
+          </p>
+          <div class="cta-buttons">
+            <a href="#projects" class="btn-primary">Lihat Project</a>
+            <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-visual"></div>
+      </div>
+    </header>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Saya adalah seorang Backend Developer yang bersemangat dalam
+              merancang arsitektur server yang kuat dan aman. Dengan pengalaman
+              dalam menangani database dan API, saya memastikan aplikasi
+              berjalan dengan lancar dan cepat.
+            </p>
+            <p>
+              Fokus utama saya adalah efisiensi kode, keamanan data, dan
+              skalabilitas sistem.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <h3>2+</h3>
+              <p>Tahun Pengalaman</p>
+            </div>
+            <div class="stat-card">
+              <h3>10+</h3>
+              <p>Project Selesai</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Tech Stack</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <i class="fab fa-node-js"></i><span>Node.js</span>
+          </div>
+          <div class="skill-card">
+            <i class="fab fa-python"></i><span>Python</span>
+          </div>
+          <div class="skill-card">
+            <i class="fas fa-database"></i><span>SQL</span>
+          </div>
+          <div class="skill-card">
+            <i class="fas fa-server"></i><span>REST API</span>
+          </div>
+          <div class="skill-card">
+            <i class="fab fa-docker"></i><span>Docker</span>
+          </div>
+          <div class="skill-card">
+            <i class="fab fa-git-alt"></i><span>Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-content">
+              <h3>E-Commerce API</h3>
+              <p>
+                RESTful API lengkap untuk platform e-commerce dengan fitur
+                autentikasi, manajemen produk, dan payment gateway.
+              </p>
+              <div class="tags">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#" target="_blank"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+                <a href="#" target="_blank"
+                  ><i class="fas fa-external-link-alt"></i> Demo</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-content">
+              <h3>Task Management System</h3>
+              <p>
+                Sistem backend untuk aplikasi manajemen tugas tim real-time
+                menggunakan WebSocket.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" target="_blank"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-content">
+              <h3>Secure Auth Service</h3>
+              <p>
+                Microservice khusus untuk menangani autentikasi dan otorisasi
+                menggunakan JWT dan OAuth2.
+              </p>
+              <div class="tags">
+                <span>Go</span>
+                <span>Redis</span>
+              </div>
+              <div class="project-links">
+                <a href="#" target="_blank"
+                  ><i class="fab fa-github"></i> Code</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section footer-section">
+      <div class="container">
+        <div class="contact-wrapper">
+          <h2>Mari Bekerja Sama</h2>
+          <p>Punya ide project menarik? Ayo diskusikan!</p>
+          <a href="mailto:bagas@example.com" class="btn-primary big-btn"
+            >Kirim Email</a
+          >
+          <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <footer>
+          <p>&copy; 2025 Bagas. All rights reserved.</p>
+        </footer>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
